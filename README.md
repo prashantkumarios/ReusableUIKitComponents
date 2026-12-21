@@ -1,6 +1,7 @@
 # ReusableUIKitComponents
 
-A single-file UIKit component starter library written in Swift. It is intended as a personal, reusable reference for iOS projects.
+A single-file UIKit component starter library written in Swift. It is intended as a reusable reference for iOS projects.
+A collection of reusable, customizable and programmatic UIKit components built using Swift for scalable iOS applications.
 
 ## Included components
 
